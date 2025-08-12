@@ -2,11 +2,11 @@
 import PackageDescription
 
 let package = Package(
-    name: "CapacitorAdmob",
+    name: "CapacitorAdmobKeder",
     platforms: [.iOS(.v14)],
     products: [
         .library(
-            name: "CapacitorAdmob",
+            name: "CapacitorAdmobKeder",
             targets: ["googleAdmodPlugin"])
     ],
     dependencies: [

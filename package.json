@@ -1,6 +1,6 @@
 {
-  "name": "capacitor-admob",
-  "version": "0.0.1",
+  "name": "capacitor-admob-keder",
+  "version": "1.0.9",
   "description": "is a plugin to create google admod integration with all its functionalities",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
@@ -13,7 +13,7 @@
     "ios/Sources",
     "ios/Tests",
     "Package.swift",
-    "CapacitorAdmob.podspec"
+    "CapacitorAdmobKeder.podspec"
   ],
   "author": "kevin leander munoz moya",
   "license": "MIT",
@@ -31,7 +31,7 @@
   ],
   "scripts": {
     "verify": "npm run verify:ios && npm run verify:android && npm run verify:web",
-    "verify:ios": "xcodebuild -scheme CapacitorAdmob -destination generic/platform=iOS",
+    "verify:ios": "xcodebuild -scheme CapacitorAdmobKeder -destination generic/platform=iOS",
     "verify:android": "cd android && ./gradlew clean build test && cd ..",
     "verify:web": "npm run build",
     "lint": "npm run eslint && npm run prettier -- --check && npm run swiftlint -- lint",
